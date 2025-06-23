@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #0d0d0d;
+  color: white;
+}
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #1a1a1a;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  background-color: #141414;
+}
+
+.hero-text span {
+  color: #ff004f;
+}
+
+.profile-img {
+  width: 250px;
+  border-radius: 20px;
+}
+
+.portfolio-section {
+  padding: 60px;
+  background-color: #0d0d0d;
+}
+
+.portfolio {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: #1f1f1f;
+  padding: 20px;
+  border-radius: 15px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 0 10px #ff004f50;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.contact {
+  background: #1a1a1a;
+  padding: 60px;
+  text-align: center;
+}
+
+footer {
+  background: #0d0d0d;
+  text-align: center;
+  padding: 20px;
+  color: #888;
+}
+
+/* 👇 Social Media Icons Styling */
+.social-icons a {
+  margin-right: 15px;
+  font-size: 20px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.social-icons a i {
+  margin-right: 8px;
+  color: #ff0055;
+}
+
+/* 👇 Project Title Styling */
+.card h3 {
+  font-size: 18px;
+  color: #ff004f;
+  margin-bottom: 10px;
+}
+
+/* 👇 Skill Icons / Images Margin Fix */
+.card i,
+.card img {
+  margin-bottom: 10px;
+}
