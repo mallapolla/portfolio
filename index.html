@@ -2,125 +2,272 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sathish Portfolio</title>
+
+  <!-- CSS -->
   <link rel="stylesheet" href="style.css" />
-  <!-- Font Awesome CDN -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
 </head>
 <body>
+  <!-- Preloader -->
+  <div id="preloader"><div class="loader"></div></div>
+
+  <!-- Header -->
   <header>
-    <nav>
+    <nav data-aos="fade-down">
       <h1>Sathish Mallapolla</h1>
-      <ul>
+      <div class="hamburger">&#9776;</div>
+      <ul class="nav-links">
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
+      <button id="theme-toggle" title="Toggle Theme"><i class="fas fa-moon"></i></button>
     </nav>
   </header>
 
-  <!-- Hero/Home Section -->
-  <section id="home" class="hero">
+  <!-- Hero Section -->
+  <section id="home" class="hero" data-aos="fade-up">
     <div class="hero-text">
       <h2>Hi, I'm <span>Sathish</span></h2>
-      <p>Full Stack Developer | Python | Django | SQL</p>
+      <p><span class="typing-text"></span><span class="cursor">|</span></p>
     </div>
     <img src="/images/sathish.photo - Copy.jpg" alt="Sathish" class="profile-img" />
   </section>
+<section id="greeting-clock" class="portfolio-section fade-in" style="text-align: center; margin-top: 20px;">
+  <h2 id="greeting">Hello!</h2>
+  <p>Current Time: <span id="live-clock">--:--:--</span></p>
+</section>
 
-  <!-- About Section -->
-  <section id="about" class="portfolio-section">
+  <!-- About -->
+  <section id="about" class="portfolio-section" data-aos="fade-right">
     <h2>About Me</h2>
     <p>
-      I'm Sathish Mallapolla, a passionate full-stack developer with a strong foundation in Python, Django, SQL, and web development technologies.
-      My mission is to contribute to real-world solutions that have social and economic impact, especially in agriculture and sustainability.
-      I enjoy building applications with clean design and robust backend logic using modern tools and frameworks.
+      I'm Sathish Mallapolla, a full-stack developer with a strong foundation in Python, Django, SQL, and web technologies. I’m focused on building impactful solutions, especially in agriculture and sustainability.
     </p>
   </section>
 
-  <!-- Skills Section -->
-  <!-- Skills Section -->
-<!-- Skills Section -->
-<!-- Skills Section -->
-<!-- Skills Section -->
-<section id="skills" class="portfolio-section">
-  <h2>My Skills</h2>
-  <div class="portfolio">
-    <div class="card">
-      <i class="fab fa-python" style="font-size: 10px;"></i>
-      <p><strong>Python</strong></p>
+  <!-- Skills -->
+  <section id="skills" class="portfolio-section" data-aos="fade-up">
+    <h2>My Skills</h2>
+    <div class="portfolio">
+      <div class="card"><i class="fab fa-python"></i><p><strong>Python</strong></p></div>
+      <div class="card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" style="width: 20px;" /><p><strong>Django</strong></p></div>
+      <div class="card"><i class="fab fa-html5" style="color:#e34c26;"></i><p><strong>HTML</strong></p></div>
+      <div class="card"><i class="fab fa-css3-alt" style="color:#264de4;"></i><p><strong>CSS</strong></p></div>
+      <div class="card"><i class="fab fa-js-square" style="color:#f0db4f;"></i><p><strong>JavaScript</strong></p></div>
+      <div class="card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" style="width: 20px;" /><p><strong>SQL</strong></p></div>
+      <div class="card"><i class="fab fa-git-alt" style="color:#f34f29;"></i><p><strong>Git</strong></p></div>
     </div>
-    <div class="card">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="Django" style="width: 20px;" />
-      <p><strong>Django</strong></p>
-    </div>
-    <div class="card">
-      <i class="fab fa-html5" style="font-size: 10px; color:#e34c26;"></i>
-      <p><strong>HTML</strong></p>
-    </div>
-    <div class="card">
-      <i class="fab fa-css3-alt" style="font-size: 10px; color:#264de4;"></i>
-      <p><strong>CSS</strong></p>
-    </div>
-    <div class="card">
-      <i class="fab fa-js-square" style="font-size: 10px; color:#f0db4f;"></i>
-      <p><strong>JavaScript</strong></p>
-    </div>
-    <div class="card">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL" style="width: 20px;" />
-      <p><strong>SQL</strong></p>
-    </div>
-    <div class="card">
-      <i class="fab fa-git-alt" style="font-size: 10px; color:#f34f29;"></i>
-      <p><strong>Git</strong></p>
-    </div>
-  </div>
-</section>
+  </section>
 
-  <!-- Projects Section -->
-  <section id="projects" class="portfolio-section">
+  <!-- Projects -->
+  <section id="projects" class="portfolio-section" data-aos="fade-left">
     <h2>My Projects</h2>
     <div class="portfolio">
       <div class="card">
-        <h3>1. Farming-Made-Easy Using Machine Learning</h3>
-        <p>
-          Developed a Python project contributing to the transformation of the agriculture sector in India using technology.
-          Leveraging smart farming and machine learning, this system — Agro-genius — predicts crop prices with high accuracy.
-        </p>
+        <h3>1. Farming-Made-Easy Using ML</h3>
+        <p>Predict crop prices using machine learning for smarter agriculture.</p>
+        <div class="project-links">
+          <a href="#" class="btn">🔗 View Live</a>
+          <a href="https://github.com/mallapolla/farming-ml" class="btn">💻 GitHub</a>
+        </div>
       </div>
       <div class="card">
-        <h3>2. Blockchain Traceability For Sustainable Agriculture</h3>
-        <p>
-          This project addresses transparency, authenticity, and sustainability in agriculture. It uses blockchain technology to enhance traceability and accountability of agricultural products, ensuring secure and verifiable supply chains.
-        </p>
+        <h3>2. Blockchain Traceability</h3>
+        <p>Transparency in the food supply chain using blockchain technology.</p>
+        <div class="project-links">
+          <a href="#" class="btn">🔗 View Live</a>
+          <a href="https://github.com/mallapolla/blockchain-agri" class="btn">💻 GitHub</a>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="contact">
+  <!-- Testimonials -->
+  <section id="testimonials" class="portfolio-section" data-aos="fade-up">
+    <h2>💬 Testimonials</h2>
+    <div class="testimonial-container">
+      <div class="testimonial-card">
+        <p>“Sathish is a committed and passionate developer. His attention to detail and ability to learn quickly made him a standout in our project.”</p>
+        <h4>- Sathish Reddy, Mentor</h4>
+      </div>
+      <div class="testimonial-card">
+        <p>“He worked with discipline and consistency. Sathish is always ready to take initiative and deliver quality work.”</p>
+        <h4>- Vishwaj, Team Lead</h4>
+      </div>
+      <div class="testimonial-card">
+        <p>“I had the pleasure of collaborating with Sathish. He brings great energy and problem-solving skills to the team.”</p>
+        <h4>- Sandhya, Peer Developer</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact" data-aos="fade-up">
     <h2>Contact Me</h2>
     <p>Email: sathishmallapolla125@gmail.com</p>
     <p>Phone: 9398308993</p>
     <div class="social-icons">
-      <a href="https://www.linkedin.com/in/sathish" target="_blank">
-        <i class="fab fa-linkedin"></i> LinkedIn
-      </a>
-      <a href="https://github.com/sathish" target="_blank">
-        <i class="fab fa-github"></i> GitHub
-      </a>
-      <a href="https://instagram.com/sathish" target="_blank">
-        <i class="fab fa-instagram"></i> Instagram
+      <a href="https://linkedin.com/in/sathish-mallapolla-6ab0182b6" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/mallapolla" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://instagram.com/sathish_mallapolla" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+
+    <h3>Send Me a Message</h3>
+    <form id="contact-form" class="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="form-status"></p>
+  </section>
+
+  <!-- Resume Section -->
+  <section id="resume" class="portfolio-section" data-aos="zoom-in">
+    <h2>📄 Resume Preview</h2>
+    <p>View or download my resume:</p>
+    <div class="resume-preview">
+      <iframe src="https://drive.google.com/file/d/1wle1QleKzRmWl-z63-bx5DeVuKWNG5G6/preview" width="100%" height="400px"></iframe>
+    </div>
+    <div style="text-align:center; margin-top:15px;">
+      <a href="https://drive.google.com/file/d/1wle1QleKzRmWl-z63-bx5DeVuKWNG5G6/view?usp=drivesdk" class="btn" target="_blank">
+        <i class="fas fa-download"></i> Download Resume
       </a>
     </div>
   </section>
+<section id="visitor" class="portfolio-section fade-in" style="text-align:center; margin-top: 30px;">
+  <h2>👁️‍🗨️ Visitor Counter</h2>
+  <p>You are visitor number: <span id="visit-count">0</span></p>
+</section>
 
   <!-- Footer -->
-  <footer>
+  <footer data-aos="fade-in">
     <p>&copy; 2025 Sathish Portfolio</p>
   </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+  <!-- JS Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800 });
+
+    const texts = ["Full Stack Developer", "Python Developer", "Django Enthusiast", "SQL & Backend Expert"];
+    const typingEl = document.querySelector(".typing-text");
+    let charIndex = 0, textIndex = 0;
+
+    function typeEffect() {
+      if (charIndex < texts[textIndex].length) {
+        typingEl.textContent += texts[textIndex][charIndex++];
+        setTimeout(typeEffect, 100);
+      } else {
+        setTimeout(eraseEffect, 1500);
+      }
+    }
+    function eraseEffect() {
+      if (charIndex > 0) {
+        typingEl.textContent = texts[textIndex].substring(0, --charIndex);
+        setTimeout(eraseEffect, 50);
+      } else {
+        textIndex = (textIndex + 1) % texts.length;
+        setTimeout(typeEffect, 300);
+      }
+    }
+    document.addEventListener("DOMContentLoaded", () => {
+      setTimeout(typeEffect, 1000);
+    });
+
+    const backToTopBtn = document.getElementById("backToTopBtn");
+    window.addEventListener("scroll", () => {
+      backToTopBtn.style.display = window.scrollY > 300 ? "block" : "none";
+    });
+    backToTopBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+    document.getElementById("contact-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+      const status = document.getElementById("form-status");
+      if (!name || !email || !message) {
+        status.textContent = "❌ Please fill all fields.";
+        status.style.color = "red";
+      } else {
+        status.textContent = "✅ Message sent successfully (simulated).";
+        status.style.color = "limegreen";
+        this.reset();
+      }
+    });
+
+    // Theme Toggle with localStorage
+const toggleBtn = document.getElementById("theme-toggle");
+const body = document.body;
+
+// Load saved theme on page load
+const savedTheme = localStorage.getItem("theme");
+if (savedTheme === "light") {
+  body.classList.add("light-mode");
+  toggleBtn.querySelector("i").classList.remove("fa-moon");
+  toggleBtn.querySelector("i").classList.add("fa-sun");
+}
+
+// Toggle theme on click
+toggleBtn.addEventListener("click", () => {
+  body.classList.toggle("light-mode");
+  const isLight = body.classList.contains("light-mode");
+
+  localStorage.setItem("theme", isLight ? "light" : "dark");
+
+  const icon = toggleBtn.querySelector("i");
+  if (isLight) {
+    icon.classList.remove("fa-moon");
+    icon.classList.add("fa-sun");
+  } else {
+    icon.classList.remove("fa-sun");
+    icon.classList.add("fa-moon");
+  }
+});
+// Visitor Counter Simulation (LocalStorage)
+let visitCount = localStorage.getItem("visitCount");
+visitCount = visitCount ? parseInt(visitCount) + 1 : 1;
+localStorage.setItem("visitCount", visitCount);
+document.getElementById("visit-count").textContent = visitCount;
+// Live Clock & Greeting
+function updateClockAndGreeting() {
+  const now = new Date();
+  const clock = document.getElementById("live-clock");
+  const greeting = document.getElementById("greeting");
+
+  const hours = now.getHours();
+  const minutes = now.getMinutes();
+  const seconds = now.getSeconds();
+
+  // Format time with leading zeros
+  const timeString = `${hours.toString().padStart(2, "0")}:${minutes
+    .toString()
+    .padStart(2, "0")}:${seconds.toString().padStart(2, "0")}`;
+  clock.textContent = timeString;
+
+  // Set greeting message
+  let greetText = "Hello";
+  if (hours < 12) greetText = "🌅 Good Morning, HR!";
+  else if (hours < 18) greetText = "🌞 Good Afternoon, Welcome!";
+  else greetText = "🌙 Good Evening, Thanks for Visiting!";
+
+  greeting.textContent = greetText;
+}
+
+setInterval(updateClockAndGreeting, 1000); // Update every second
+
+
+  </script>
 </body>
-</html>
+</html> 
